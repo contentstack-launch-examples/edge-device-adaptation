@@ -4,6 +4,9 @@
   "version": "2.0.4",
   "private": true,
   "author": "Contentstack",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build --webpack",
